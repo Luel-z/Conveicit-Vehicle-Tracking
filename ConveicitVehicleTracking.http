@@ -1,0 +1,6 @@
+@ConveicitVehicleTracking_HostAddress = http://localhost:5077
+
+GET {{ConveicitVehicleTracking_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
