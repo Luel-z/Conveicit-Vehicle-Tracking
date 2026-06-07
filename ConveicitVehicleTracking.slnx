@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ConveicitVehicleTracking.API/ConveicitVehicleTracking.API.csproj" />
+  <Project Path="ConveicitVehicleTracking.Application/ConveicitVehicleTracking.Application.csproj" />
+  <Project Path="ConveicitVehicleTracking.Domain/ConveicitVehicleTracking.Domain.csproj" />
+  <Project Path="ConveicitVehicleTracking.Infrastructure/ConveicitVehicleTracking.Infrastructure.csproj" />
+</Solution>
